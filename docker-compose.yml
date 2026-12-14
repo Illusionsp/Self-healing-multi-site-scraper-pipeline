@@ -1,0 +1,12 @@
+services:
+  scraper:
+    build: .
+    container_name: self-healing-scraper
+    environment:
+      - DB_PATH=/app/data/scraper.db
+      - OUTPUT_DIR=/app/output
+      - PLAYWRIGHT_HEADLESS=true
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    command: ["python", "main.py", "--dashboard"]

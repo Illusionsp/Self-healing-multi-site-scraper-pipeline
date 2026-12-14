@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Fleet Health & Market Intelligence</title>
+  <style>
+    :root { --bg:#0b1020; --card:#131a2e; --muted:#9fb0d0; --text:#e8eefc; --ok:#35d07f; --warn:#ffcc66; --bad:#ff6b6b; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; background:var(--bg); color:var(--text); }
+    .wrap { max-width:1200px; margin:0 auto; padding:24px; }
+    h1 { margin:0 0 8px 0; font-size:28px; }
+    .sub { color:var(--muted); margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid rgba(255,255,255,0.06); border-radius:14px; padding:16px; box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+    .k { color:var(--muted); font-size:12px; letter-spacing:.04em; text-transform:uppercase; }
+    .v { font-size:28px; margin-top:6px; }
+    .ok { color:var(--ok); } .warn { color:var(--warn); } .bad { color:var(--bad); }
+    table { width:100%; border-collapse: collapse; margin-top:10px; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); font-size:13px; }
+    th { color:var(--muted); font-weight:600; }
+    .section { margin-top:18px; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; background:rgba(255,255,255,0.08); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Fleet Health & Market Intelligence</h1>
+    <div class="sub">Generated at 2026-12-14 13:11:20Z (local time)</div>
+
+    <div class="grid">
+      <div class="card"><div class="k">Fleet Uptime (avg)</div><div class="v ok">100.00%</div></div>
+      <div class="card"><div class="k">Completeness (avg)</div><div class="v bad">50.00%</div></div>
+      <div class="card"><div class="k">Products Tracked</div><div class="v">2</div></div>
+      <div class="card"><div class="k">Heal Events</div><div class="v">2</div></div>
+    </div>
+
+    <div class="section card">
+      <div class="k">Self-Healing Timeline</div>
+      <table>
+        <thead><tr><th>Time</th><th>Site</th><th>Tier</th><th>Reason</th><th>Success</th><th>Notes</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:49.920436+00:00</td>
+            <td>demo_site_b</td>
+            <td><span class="pill">Tier 1</span></td>
+            <td>DOM_DRIFT_DETECTED(LOW_COMPLETENESS_0.50)</td>
+            <td class="ok">yes</td>
+            <td>heuristic patterns</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:48.575666+00:00</td>
+            <td>demo_site_a</td>
+            <td><span class="pill">Tier 1</span></td>
+            <td>DOM_DRIFT_DETECTED(LOW_COMPLETENESS_0.50)</td>
+            <td class="ok">yes</td>
+            <td>heuristic patterns</td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section card">
+      <div class="k">Price Trends (latest records)</div>
+      <table>
+        <thead><tr><th>Scraped At</th><th>Site</th><th>Category</th><th>Price</th><th>Currency</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:49.926628+00:00</td>
+            <td>demo_site_b</td>
+            <td>books</td>
+            <td>29.90</td>
+            <td>USD</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:48.581793+00:00</td>
+            <td>demo_site_a</td>
+            <td>electronics</td>
+            <td>499.99</td>
+            <td>USD</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:40.421325+00:00</td>
+            <td>demo_site_b</td>
+            <td>books</td>
+            <td>29.90</td>
+            <td>EUR</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T13:10:40.411271+00:00</td>
+            <td>demo_site_a</td>
+            <td>electronics</td>
+            <td>499.99</td>
+            <td>USD</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T10:53:51.596446</td>
+            <td>demo_site_b</td>
+            <td>books</td>
+            <td>29.90</td>
+            <td>EUR</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2026-12-14T10:53:51.577256</td>
+            <td>demo_site_a</td>
+            <td>electronics</td>
+            <td>499.99</td>
+            <td>USD</td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section card">
+      <div class="k">Category Distribution</div>
+      <table>
+        <thead><tr><th>Category</th><th>Count</th></tr></thead>
+        <tbody>
+        
+          <tr><td>books</td><td>3</td></tr>
+        
+          <tr><td>electronics</td><td>3</td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section card">
+      <div class="k">Recent Runs</div>
+      <table>
+        <thead><tr><th>ID</th><th>Site</th><th>Status</th><th>Pages</th><th>Sel Ver</th><th>Heals</th><th>Latency ms</th><th>Uptime %</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td class="mono">8</td>
+            <td>demo_site_b</td>
+            <td>success</td>
+            <td>0</td>
+            <td>-</td>
+            <td>0</td>
+            <td>0.5</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">7</td>
+            <td>demo_site_a</td>
+            <td>success</td>
+            <td>0</td>
+            <td>-</td>
+            <td>0</td>
+            <td>0.8</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">6</td>
+            <td>demo_site_b</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v2</td>
+            <td>1</td>
+            <td>1333.0</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">5</td>
+            <td>demo_site_a</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v2</td>
+            <td>1</td>
+            <td>2160.4</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">4</td>
+            <td>demo_site_b</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v1</td>
+            <td>0</td>
+            <td>95.0</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">3</td>
+            <td>demo_site_a</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v2</td>
+            <td>0</td>
+            <td>120.0</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">2</td>
+            <td>demo_site_b</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v1</td>
+            <td>0</td>
+            <td>95.0</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td class="mono">1</td>
+            <td>demo_site_a</td>
+            <td>success</td>
+            <td>1</td>
+            <td>v2</td>
+            <td>0</td>
+            <td>120.0</td>
+            <td>100.00</td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>
